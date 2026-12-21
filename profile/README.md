@@ -19,8 +19,6 @@ A cross-platform application server for PHP, Python, Ruby and more. One binary p
 - [laravel-volucer](https://github.com/sailantis/laravel-volucer), [symfony-volucer](https://github.com/sailantis/symfony-volucer), [spiral-volucer](https://github.com/sailantis/spiral-volucer), [azera-volucer](https://github.com/sailantis/azera-volucer) — framework bridges
 - [volucer-competition](https://github.com/sailantis/volucer-competition) — benchmarks
 
-More at **[volucer.dev](https://volucer.dev)**.
-
 ### Azera — PHP framework
 
 A lightweight, fast PHP framework for building modern web applications and CLI tools. Use as much or as little as you need.
@@ -30,8 +28,6 @@ A lightweight, fast PHP framework for building modern web applications and CLI t
 - [azera-aop](https://github.com/sailantis/azera-aop), [azera-cache](https://github.com/sailantis/azera-cache), [azera-log](https://github.com/sailantis/azera-log), [azera-queue](https://github.com/sailantis/azera-queue), [azera-auth](https://github.com/sailantis/azera-auth) — components
 - [azera-roadrunner](https://github.com/sailantis/azera-roadrunner), [azera-swoole](https://github.com/sailantis/azera-swoole), [azera-volucer](https://github.com/sailantis/azera-volucer) — application-server adapters
 - [azera-competition](https://github.com/sailantis/azera-competition) — competition course
-
-More at **[azera.dev](https://azera.dev)**.
 
 ### Clarity — PHP template engine
 
