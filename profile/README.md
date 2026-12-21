@@ -1,14 +1,14 @@
 # Sailantis
 
-**An umbrella for open-source developer tools, and one commercial product.**
+Sailantis brings together open-source developer tools and a commercial product.
 
-Most of what lives here is MIT-licensed open source. Contributions, issues and ideas are welcome across all of it — no CLA, no paperwork, just normal pull requests.
+Most of our open-source projects are MIT-licensed. Contributions, issues, and ideas are welcome; no CLA is required.
 
 ## Open-source projects
 
 ### Volucer — application server
 
-A cross-platform application server for PHP, Python, Ruby and more. One binary provides HTTP/1.1, HTTP/2 and HTTP/3, routing, TLS with automatic ACME certificates, static files, and process supervision.
+Volucer is a cross-platform application server for PHP, Python, Ruby, and other runtimes. It provides HTTP/1.1, HTTP/2, and HTTP/3, routing, TLS with automatic ACME certificates, static file serving, and process supervision.
 
 - [volucer](https://github.com/sailantis/volucer) — the server itself (Rust)
 - [volucer-php-sdk](https://github.com/sailantis/volucer-php-sdk) — PHP worker SDK
@@ -21,7 +21,7 @@ A cross-platform application server for PHP, Python, Ruby and more. One binary p
 
 ### Azera — PHP framework
 
-A lightweight, fast PHP framework for building modern web applications and CLI tools. Use as much or as little as you need.
+Azera is a PHP framework for building web applications and CLI tools. Its components can be used together or independently.
 
 - [azera-framework](https://github.com/sailantis/azera-framework) — the framework
 - [azera-app](https://github.com/sailantis/azera-app) — application skeleton
@@ -31,19 +31,19 @@ A lightweight, fast PHP framework for building modern web applications and CLI t
 
 ### Clarity — PHP template engine
 
-A fast, secure and expressive PHP template engine: sandboxed by default, with policy-based access when templates need more.
+Clarity is a PHP template engine with sandboxing enabled by default and policy-based access controls for templates that need additional capabilities.
 
 - [clarity-engine](https://github.com/sailantis/clarity-engine) — the engine
 - [clarity-competition](https://github.com/sailantis/clarity-competition) — benchmarks
 
 ## Commercial product
 
-- **[PhpThunder](https://github.com/sailantis/phpthunder)** — a PHP language server, debugger and workflow extension for VS Code. PhpThunder is a commercial product; licensing, downloads and support are at **[sailantis.com](https://sailantis.com)**. It is not part of the open-source projects above.
+- **[PhpThunder](https://github.com/sailantis/phpthunder)** — a PHP language server, debugger, and workflow extension for VS Code. It is a commercial product; licensing, downloads, and support are available at **[sailantis.com](https://sailantis.com)**.
 
 ## Contributing
 
-Open-source contributions are to the projects themselves — not work for hire for PhpThunder or any commercial offering. Each project has its own `CONTRIBUTING.md` where present; in short:
+Contributions to open-source repositories are for those projects and are not work for hire for PhpThunder or another commercial offering. Check each repository for its `CONTRIBUTING.md`; general guidelines:
 
-- Open an issue to discuss a bug or feature before a large pull request.
-- Keep pull requests focused; tests are appreciated for new behavior.
-- Report security issues privately via the repository's *Security → Report a vulnerability* form, not as a public issue.
+- Open an issue to discuss substantial changes before submitting a pull request.
+- Keep pull requests focused and include tests for new behavior where appropriate.
+- Report security issues privately using the repository's *Security → Report a vulnerability* form.
